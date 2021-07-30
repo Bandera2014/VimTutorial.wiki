@@ -1,9 +1,4 @@
 Welcome to the VimTutorial wiki!
----
-id: 00vimoverview
-title: Vim Overview
-sidebar_label: Overview
----
 
 ## Overview
 
